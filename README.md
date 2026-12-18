@@ -40,7 +40,7 @@ I build full-stack applications, explore AI and cybersecurity, and contribute to
 - AWS AI for Bharat Finalist
 - 2× Hackathon Winner
 - 2× Capture The Flag (CTF) Winner
--### Open Source Contributions
+- ### Open Source Contributions
 [![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
 
