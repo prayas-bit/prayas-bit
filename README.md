@@ -1,21 +1,47 @@
-# 💫 About Me:
-### 👋 Hi there, I’m Prayas<br><br>🚀 **I’m currently working on**  <br>- Building cool projects and improving my coding skills  <br><br>🤝 **I’m looking to collaborate on**  <br>- Open source tools and real-world apps  <br><br>💡 **I’m looking for help with**  <br>- Learning advanced CS concepts & best practices  <br><br>📚 **I’m currently learning**  <br>- MERN stack, DSA<br><br>💬 **Ask me about**  <br>- Web development, problem solving, teamwork  <br><br>⚡ **Fun fact**  <br>- 🐞 Bugs follow me… I catch them eventually<br>
+# prayas pati.
 
+`developer / builder / open source`
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/prayas.pati/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prayas-pati/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prayaaaas@gmail.com) 
+[![Email](https://img.shields.io/badge/Email-30363d?style=flat-square&logo=gmail&logoColor=white)](mailto:praaayas@gmail.com)
 
-### Open Source Contributions
-[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+### ~/about
 
+Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+I build full-stack applications, explore AI and cybersecurity, and contribute to open source.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### ~/stack
 
----
-[![](https://visitcount.itsvg.in/api?id=prayas-bit&icon=0&color=0)](https://visitcount.itsvg.in)
+**Languages**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,html,css&theme=dark)
+
+**Frameworks & databases**
+
+![Frameworks](https://skillicons.dev/icons?i=react,fastapi,sqlite&theme=dark)
+
+**Tools & deployment**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vercel&theme=dark)
+
+`SQLAlchemy` · `REST APIs` · `RAG` · `JWT` · `RBAC` · `Render`
+
+### ~/projects
+
+- **[CineSphere](https://github.com/prayas-bit?tab=repositories&q=CineSphere)** — Full-stack cinema booking platform with interactive seat selection, atomic bookings, seat locking and an admin dashboard.  
+  `React` `FastAPI` `SQLite` `SQLAlchemy` `JWT`
+- **[UdyamAI](https://github.com/prayas-bit?tab=repositories&q=Udyam)** — AI-powered platform for entrepreneurs and small businesses. Developed the RAG component to provide document-grounded answers about government schemes.  
+  `RAG` `LLMs` `Document Retrieval`
+- **[Metrix](https://github.com/prayas-bit?tab=repositories&q=Metrix)**
+  <!-- Add verified project description and technology stack here. -->
+
+### ~/milestones
+
+- AWS AI for Bharat Finalist
+- 2× Hackathon Winner
+- 2× Capture The Flag (CTF) Winner
+- 2 merged pull requests in Kestra during Hacktoberfest
+
+### ~/connect
+
+[Email](mailto:praaayas@gmail.com) · [GitHub](https://github.com/prayas-bit)
