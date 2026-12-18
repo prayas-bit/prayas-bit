@@ -1,50 +1,27 @@
-# prayas pati.
+![Prayas Pati](./banner.svg)
 
-`developer / builder / open source`
+### Trainer Profile
 
-[![Email](https://img.shields.io/badge/Email-30363d?style=flat-square&logo=gmail&logoColor=white)](mailto:praaayas@gmail.com)
+Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru. I enjoy building software and contributing to open source.
 
-### ~/about
+### Skills / Move Set
 
-Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru.
+![Skills](https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css,react,nextjs,tailwind,fastapi,sqlite,postgres,supabase,docker,git,github,githubactions,vercel&theme=dark&perline=19) `SQLAlchemy` · `Pydantic` · `NumPy` · `TanStack Table` · `Recharts` · `REST APIs` · `RAG` · `JWT` · `RBAC` · `Render` · `Pytest` · `WeasyPrint` · `python-docx`
 
-I build full-stack applications, explore AI and cybersecurity, and contribute to open source.
+### Projects / Pokédex
 
-### ~/stack
+- **[CineSphere](https://github.com/prayas-bit?tab=repositories&q=CineSphere)** — Full-stack cinema booking platform with real-time seat locking.
+- **[UdyamAI](https://github.com/prayas-bit?tab=repositories&q=Udyam)** — RAG-powered government scheme discovery platform.
+- **[Metrix76](https://github.com/prayas-bit/Metrix76)** — Laboratory management platform for automated weighing instrument testing and regulatory compliance.
 
-**Languages**
-
-![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,html,css&theme=dark)
-
-**Frameworks & databases**
-
-![Frameworks](https://skillicons.dev/icons?i=react,fastapi,sqlite&theme=dark)
-
-**Tools & deployment**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vercel&theme=dark)
-
-`SQLAlchemy` · `REST APIs` · `RAG` · `JWT` · `RBAC` · `Render`
-
-### ~/projects
-
-- **[CineSphere](https://github.com/prayas-bit?tab=repositories&q=CineSphere)** — Full-stack cinema booking platform with interactive seat selection, atomic bookings, seat locking and an admin dashboard.  
-  `React` `FastAPI` `SQLite` `SQLAlchemy` `JWT`
-- **[UdyamAI](https://github.com/prayas-bit?tab=repositories&q=Udyam)** — AI-powered platform for entrepreneurs and small businesses. Developed the RAG component to provide document-grounded answers about government schemes.  
-  `RAG` `LLMs` `Document Retrieval`
-- **[Metrix](https://github.com/prayas-bit?tab=repositories&q=Metrix)**
-  <!-- Add verified project description and technology stack here. -->
-
-### ~/milestones
+### Gym Badges / Achievements
 
 - AWS AI for Bharat Finalist
 - 2× Hackathon Winner
 - 2× Capture The Flag (CTF) Winner
-- ### Open Source Contributions
+
+### Open Source / Side Quests
+
 [![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
-
-
-### ~/connect
-
-[Email](mailto:praaayas@gmail.com) · [GitHub](https://github.com/prayas-bit)
+[![Email](https://img.shields.io/badge/Contact-DC0A2D?style=flat-square&logo=gmail&logoColor=white)](mailto:praaayas@gmail.com)
