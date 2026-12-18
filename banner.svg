@@ -1,0 +1,27 @@
+<svg width="850" height="200" viewBox="0 0 850 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#DC0A2D"/><stop offset="100%" stop-color="#8B0018"/></linearGradient>
+    <style>
+      .title { font: 800 36px 'Courier New', monospace; fill: #1D2C5E; letter-spacing: 2px; }
+      .subtitle { font: 700 16px 'Courier New', monospace; fill: #2A75BB; }
+      .badge { font: 700 13px 'Courier New', monospace; fill: #FFFFFF; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: no-preference) { .led { animation: blink 1.8s infinite ease-in-out; } }
+    </style>
+  </defs>
+  <rect width="850" height="200" rx="18" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="838" height="188" rx="14" stroke="#FFCB05" stroke-width="3"/>
+  <circle cx="42" cy="34" r="16" fill="#28AAFD" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="37" cy="29" r="5" fill="#A6E1FF"/>
+  <circle cx="72" cy="26" r="6" fill="#FF3B30" class="led"/>
+  <circle cx="92" cy="26" r="6" fill="#FFCC00"/>
+  <circle cx="112" cy="26" r="6" fill="#4CD964"/>
+  <text x="818" y="36" text-anchor="end" font-family="monospace" font-size="12" font-weight="bold" fill="#FFCB05">POKÉDEX / DEV EDITION</text>
+  <rect x="28" y="60" width="794" height="118" rx="10" fill="#98CB98" stroke="#222222" stroke-width="4"/>
+  <rect x="36" y="68" width="778" height="102" rx="6" fill="#E8F5E9"/>
+  <g transform="translate(715, 76)" opacity="0.18"><circle cx="42" cy="42" r="38" stroke="#1D2C5E" stroke-width="6"/><path d="M4 42 H80" stroke="#1D2C5E" stroke-width="6"/><circle cx="42" cy="42" r="12" fill="#E8F5E9" stroke="#1D2C5E" stroke-width="6"/></g>
+  <rect x="52" y="80" width="125" height="24" rx="4" fill="#1D2C5E"/>
+  <text x="64" y="96" class="badge">TRAINER CARD</text>
+  <text x="52" y="135" class="title">PRAYAS PATI</text>
+  <text x="54" y="158" class="subtitle">CLASS: FULL-STACK DEVELOPER  |  @prayas-bit</text>
+</svg>
