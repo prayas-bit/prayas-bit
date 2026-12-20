@@ -1,9 +1,5 @@
 # Prayas Pati
 
-### About Me
-
-- Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru.
-- Fullstack Developer.
 
 ### Skills
 
