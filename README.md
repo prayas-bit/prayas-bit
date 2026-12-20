@@ -17,8 +17,5 @@
 - 2× Hackathon Winner
 - 2× Capture The Flag (CTF) Winner
 
-### Open Source
-
-[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
 [![Email](https://img.shields.io/badge/Contact-DC0A2D?style=flat-square&logo=gmail&logoColor=white)](mailto:praaayas@gmail.com)
