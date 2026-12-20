@@ -1,8 +1,9 @@
-![Prayas Pati](./banner.svg)
+# Prayas Pati
 
-### Trainer Profile
+### About Me
 
-Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru. I enjoy building software and contributing to open source.
+- Computer Science (Cyber Security) undergraduate at DSCE, Bengaluru.
+- Fullstack Developer.
 
 ### Skills
 
